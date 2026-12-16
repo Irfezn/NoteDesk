@@ -1,0 +1,22 @@
+:root{font:16px/1.5 system-ui,sans-serif;color:#192b2d;background:#f4f8f7;color-scheme:light;--teal:#075f56;--line:#d7e5e1;--muted:#506765}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}.wrap{max-width:69rem;margin:auto;padding-inline:1.25rem}
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:.65rem;height:4rem;font-weight:750}
+.logo{display:grid;place-items:center;background:var(--teal);color:#fff;width:1.95rem;height:1.95rem;border-radius:.55rem}
+.intro{margin:2.75rem 0 1.6rem}.eyebrow{font-size:.75rem;letter-spacing:.16em;font-weight:750;color:var(--teal)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2.1rem,5vw,3.2rem);letter-spacing:-.055em}
+.intro p:last-child,time{color:var(--muted)}h2{font-size:1.15rem}h3{font-size:1.05rem}
+.workspace{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.25fr);gap:1.25rem;align-items:start;padding-bottom:2.5rem}
+.panel{border:1px solid var(--line);background:#fff;border-radius:1rem;padding:1.15rem}
+label{display:block;margin:.8rem 0 .28rem;font-weight:650;font-size:.88rem}
+input,textarea,button{font:inherit}input,textarea{width:100%;padding:.6rem .7rem;border:1px solid #a1b7b1;border-radius:.5rem;color:inherit;background:#fff}
+textarea{resize:vertical;min-height:7rem}button{font-size:.88rem;cursor:pointer;border:1px solid transparent;border-radius:.5rem;padding:.42rem .72rem;font-weight:650}
+button:disabled{opacity:.55;cursor:not-allowed}:focus-visible{outline:3px solid #31a498;outline-offset:2px}
+.primary{background:var(--teal);color:#fff}.secondary{background:#ecf6f4;color:#164743}.danger{background:#fff1ef;color:#a0291f}
+.actions,.heading,.card-footer{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}.editor .actions{margin-top:.65rem}
+.heading{margin:.1rem 0 .8rem}.count{border-radius:99px;background:#dcefeb;padding:.07rem .55rem;font-size:.78rem;font-weight:700}
+.cards{padding:0;margin:0;list-style:none;display:grid;gap:.75rem}
+.card-footer{justify-content:space-between;margin-top:.9rem}.note-text{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:.4rem}.card h3{overflow-wrap:anywhere}
+time,.message{font-size:.83rem}.message{margin-top:.65rem;color:var(--teal)}.message.error{color:#a0291f}.empty{color:var(--muted)}.empty button{margin-top:.55rem}
+@media(max-width:700px){.workspace{grid-template-columns:1fr}.intro{margin-top:1.6rem}}

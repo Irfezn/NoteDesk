@@ -2,7 +2,11 @@
 
 NoteDesk is a full-stack web application for managing text notes. Users can create, view, edit and delete notes with a title and content. The app asks for confirmation before deleting a note. This is a shared demo without authentication; use sample data only.
 
-<!-- Add the verified live demo URL here after deployment. -->
+**Live demo:** [Open NoteDesk](https://notedesk-production.up.railway.app/)
+
+## Deployment
+
+I deployed NoteDesk from GitHub to Railway and connected the Express app to a separate MySQL service. I configured the database connection using Railway environment variables so credentials are not stored in the repository.
 
 ## Tech stack
 
